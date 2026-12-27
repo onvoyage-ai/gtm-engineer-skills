@@ -17,7 +17,7 @@ High-value sources for AI citation:
 - GitHub (discussions, awesome-lists, READMEs)
 - Stack Overflow / Stack Exchange (technical authority)
 - Industry-specific forums and communities
-- Free directories (G2, Capterra, Product Hunt, niche directories)
+- Free directories (G2, Capterra, Product Hunt, [RankInPublic](https://rankinpublic.xyz/agents) — DR 55 keyless Agent API via `POST /api/agent/submit` & `/llms.txt`, niche directories)
 - Dev.to, Medium, Hashnode (syndication platforms)
 
 ## Inputs
